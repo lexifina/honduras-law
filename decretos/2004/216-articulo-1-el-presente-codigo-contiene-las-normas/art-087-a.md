@@ -1,0 +1,1 @@
+ARTÍCULO 87-A.- La Dirección Ejecutiva de Ingresos (DEI), para la determinación de las obligaciones tributarias, de acuerdo con las regulaciones en las leyes tributarias o administrativas, verificará la existencia de precios de transferencia en las operaciones derivadas de transacciones mercantiles realizadas. Una ley especial regulara esta materia.17
