@@ -16,6 +16,9 @@ What it does:
 - adds one line about notes.json to constitucion/README.md (after the heading block) if it is not there yet;
 - checks that every note it wrote occurs in the source text after whitespace normalisation and prints "N/N match".
 
+With "lima" as first argument it builds the Tratado General de Paz of 1980 named in the Constitution instead;
+see lima_1980.py.
+
 It does not commit; the commit is made by hand with author date noon (UTC-6) on the In-force day in its trailer.
 """
 import argparse
@@ -84,6 +87,10 @@ def footnotes(text):
 
 
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "lima":
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import lima_1980
+        return lima_1980.main(sys.argv[2:])
     ap = argparse.ArgumentParser()
     ap.add_argument("source_txt")
     ap.add_argument("--repo", default=".")
