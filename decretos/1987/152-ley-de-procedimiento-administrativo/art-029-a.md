@@ -1,0 +1,3 @@
+ARTICULO 29-A. Cuando por el silencio de la autoridad en términos señalados en el
+
+Articulo anterior, el interesado presuma que a operado en su favor la AFIRMATIVA FICTA, deberá de solicitar para la plena eficacia el acto presunto, en un término de hasta ocho días hábiles la certificación de que ha operado en su favor la Afirmativa Ficta. La certificación que se expida hará una relación sucinta de la solicitud presentada y del procedimiento seguido, de la fecha de iniciación y del vencimiento del plazo con que contó la autoridad competente para dictar su relación y la manifestación de que ha operado la AFIRMATIVA FICTA, producirá todos los efectos legales de la resolución favorable que se pidió; y es deber de todas las personas y autoridades de reconocerlas así.
