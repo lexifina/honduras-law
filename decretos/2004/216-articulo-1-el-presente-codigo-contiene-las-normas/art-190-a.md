@@ -1,0 +1,1 @@
+Articulo 190-A.- En los casos constitutivos de delito, además de las sanciones pecuniarias que corresponda aplicar, la Dirección Ejecutiva de Ingresos (DEI), exigirá el pago de los impuestos, contribuciones, tasas, multas o recargos omitidos, sin que ello afecte el procedimiento penal.57
