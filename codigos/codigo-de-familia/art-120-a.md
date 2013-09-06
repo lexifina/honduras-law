@@ -1,0 +1,1 @@
+Artículo 120-A.15 Cuando la o las personas adoptantes sean extranjeras con permiso especial de permanencia en el país, además de los requisitos indicados en el Artículo precedente deberán acreditar su permanencia continua en el país con un mínimo de tres (3) años y el compromiso de seguimiento por parte de la institución a la que se refiere el Articulo 120-B de este Código.
