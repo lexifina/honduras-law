@@ -2,6 +2,8 @@
 
 CRH · 1 versions, from 2021-01-28 (latest in force: 2021-01-28) · <https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf>
 
+Notas de reforma, interpretación y derogación por artículo, y el estado de reformas derogadas o pendientes de ratificación: [notes.json](notes.json).
+
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
 | Art. 1 | [art-001.md](art-001.md) | 0 |  |
