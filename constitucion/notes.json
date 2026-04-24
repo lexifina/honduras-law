@@ -1,0 +1,639 @@
+{
+  "status": [
+    {
+      "provision": "Artículo 370",
+      "state": "repealed",
+      "by": "Decreto No. 268-2002 (La Gaceta No. 29,691, 2002-01-25), ratificado por Decreto No. 2-2002 (La Gaceta No. 29,800, 2002-06-06)",
+      "date": "2002-06-06",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 377",
+      "state": "repealed",
+      "by": "Decreto No. 262-2000 (La Gaceta No. 29,414, 2001-02-26), ratificado por Decreto No. 38-2001 (La Gaceta No. 29,489, 2001-05-29)",
+      "date": "2001-05-29",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículos 294, 303, 304 y 329 (reformas de los Decretos No. 236-2012 y No. 9-2013, Zonas de Empleo y Desarrollo Económico)",
+      "state": "repealed",
+      "by": "Decreto No. 32-2022 (La Gaceta No. 35,902, 2022-04-21), artículo 1: deroga en su totalidad los Decretos No. 236-2012 y No. 9-2013; artículo 3: debe ser ratificado en la subsiguiente legislatura ordinaria y entra en vigencia el día de su publicación. El texto de constitucion/ aún muestra la redacción reformada de 2013.",
+      "date": "2022-04-21",
+      "source": "https://d7.amerika21.de/files/a21/docs/2022/21_de_abril_2022_gaceta_no._35902.pdf"
+    },
+    {
+      "provision": "Artículos 189, 190, 194, 195, 201, 207, 208, 218, 241, 245 numeral 6) y 312 (reformas del Decreto No. 53-2026)",
+      "state": "not-in-force",
+      "by": "Decreto No. 53-2026 (La Gaceta No. 37,125, 2026-04-24), artículo 4: debe ratificarse constitucionalmente en la siguiente legislatura ordinaria en cuanto a las reformas constitucionales. El texto de constitucion/ no incluye estas reformas.",
+      "date": "2026-04-24",
+      "source": "https://www.tsc.gob.hn/web/leyes/Decreto-53-2026.pdf"
+    }
+  ],
+  "notes": [
+    {
+      "provision": "Artículo 5",
+      "note": "Artículo 5. Reformado por Decreto No.200-2018 de fecha 24 de enero del 2019 y publicado en el Diario Oficial La Gaceta No.35,856 de fecha 28 de enero del 2019. Ratificado por decreto No.2-2019 del 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 17",
+      "note": "Artículo 17. Reformado por Decreto No.237-2012 de fecha 23 de enero del 2012, publicado en el Diario Oficial Gaceta Nº33,033 del 24 de enero del 2013. Ratificado por Decreto No.10-2013 del 30 de enero del 2013, publicado en el Diario Oficial La Gaceta No. 33, 086 de fecha 27 de marzo del 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 23",
+      "note": "Artículo 23. Numeral 2. Interpretado por Decreto No.13-2001 de fecha 23 de febrero del 2001, publicado en el Diario Oficial La Gaceta No.29, 423 del 8 de marzo del 2001.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 28",
+      "note": "Artículo 28. Reformado por Decreto No.345-2002 de fecha 22 de octubre del 2002, publicado en el Diario Oficial la Gaceta No. 29,999 del 30 de enero del 2003. Ratificado por Decreto No.31-2003 de 11 de marzo del 2003, publicado en el Diario Oficial la Gaceta No 30,063 de fecha 16 de abril del 2003.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 29",
+      "note": "Artículo 29. Reformado por Decreto No.345-2002 de fecha 22 de octubre del 2002, publicado en el Diario Oficial la Gaceta No. 29,999 del 30 de enero del 2003. Ratificado por Decreto No.31-2003 de 11 de marzo del 2003, publicado en el Diario Oficial la Gaceta No 30,063 de fecha 16 de abril del 2003.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Capítulo III-A",
+      "note": "Capítulo III-A. Adicionado por Decreto No.200-2018 de fecha 24 de enero del 2019, publicado en el Diario Oficial la Gaceta No. 34,856 del 28 de enero del 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 43-A",
+      "note": "Artículo 43-A. Adicionado por Decreto No.200-2018 de fecha 24 de enero del 2019, publicado en el Diario Oficial La Gaceta No.34,856 del 28 de enero del 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 43-B",
+      "note": "Artículo 43-B. Adicionado por Decreto No.200-2018 de fecha 24 de enero del 2019, publicado en el Diario Oficial La Gaceta No.34,856 del 28 de enero del 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 51",
+      "note": "Artículo. 51. Reformado por Decreto No.200-2018 de fecha 24 de enero del 2019, publicado en el Diario Oficial la Gaceta No. 34,856 del 28 de enero del 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 52",
+      "note": "Artículo. 52. Reformado por Decreto No.200-2018 de fecha 24 de enero del 2019, publicado en el Diario Oficial la Gaceta No. 34,856 del 28 de enero del 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 53",
+      "note": "Artículo. 53. Reformado por Decreto No.200-2018 de fecha 24 de enero del 2019, publicado en el Diario Oficial la Gaceta No. 34,856 del 28 de enero del 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 54",
+      "note": "Artículo. 54. Reformado por Decreto No.200-2018 de fecha 24 de enero del 2019, publicado en el Diario Oficial la Gaceta No. 34,856 del 28 de enero del 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 55",
+      "note": "Artículo. 55. Reformado por Decreto No.200-2018 de fecha 24 de enero del 2019, publicado en el Diario Oficial la Gaceta No. 34,856 del 28 de enero del 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 59",
+      "note": "Artículo 59. Reformado por Decreto No. 191-94 de fecha 15 de diciembre de 1994, publicado en el Diario Oficial La Gaceta No. 27,553 de fecha 14 de febrero de 1995. Ratificado por Decreto No. 2-95 de fecha 7 de febrero de 1995, publicado en el Diario Oficial La Gaceta No.27, 595 del 4 de marzo de 1995.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 67",
+      "note": "Artículo 67. Reformado por Decreto No.192-2020 de fecha 21 de enero de 2021 y Publicado en el Diario Oficial La Gaceta No. 35,494 del 22 de enero de 2021 y Ratificado por Decreto No.3-2021 de fecha 28 de enero del 2021 y Publicado en el Diario Oficial La Gaceta No.35,500 del 28 de enero del 2021.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 71",
+      "note": "Artículo 71. Reformado por Decreto No.106-2011 de fecha 24 de junio de 2011 y Publicado en el Diario Oficial La Gaceta No. 32,588 del 8 de agosto de 2011. Ratificado por Decreto No. 88-2012 de fecha 24 de mayo de 2012 y publicado en el Diario Oficial La Gaceta No. 32, 847 de fecha 15 de junio de 2012.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 90",
+      "note": "Artículo 90. Párrafo segundo Interpretado por Decreto No.58-93 de fecha 30 de marzo de 1993 y publicado en el Diario Oficial la Gaceta Nº27,059 del 2 de junio de 1993.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 92",
+      "note": "Artículo 92. Reformado por Decreto No.106-2011 de fecha 24 de junio de 2011 y publicado en el Diario Oficial La Gaceta No.32, 588 del 8 de agosto de 2011. Ratificado por Decreto No. 88-2012 de fecha 24 de junio de 2012 y publicado en el Diario Oficial La Gaceta No. 32,847 de 15 de junio de 2012.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 97",
+      "note": "Artículo 97. Reformado por Decreto No.46-97 de fecha 5 de mayo de 1997 y publicado en el Diario Oficial La Gaceta No. 28,318 de fecha 23 de julio de 1997. Ratificado por Decreto No.258-98 de fecha 30 de octubre de 1998, publicado en la Gaceta N°28,736 de fecha 9 de diciembre de 1998.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 102",
+      "note": "Artículo 102. Reformado por Decreto No.269-2011 de fecha 19 de enero de 2012 y publicado en el Diario Oficial La Gaceta No.32, 729 de fecha 24 de enero de 2012. Ratificado por Decreto No.2-2012 de fecha 25 de enero 2012 y publicado en el diario Oficial La Gaceta No. 32,758 de fecha 27 de febrero de 2012.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 112",
+      "note": "Artículo 112. Reformado por Decreto No. 192-2020 de fecha 21 de enero del 2021, publicado en el Diario Oficial la Gaceta No 35,494 de fecha 22 de enero del 2021 y Ratificado por Decreto No.3-2021 de fecha 28 de enero del 2021 y Publicado en el Diario Oficial La Gaceta No.35,500 del 28 de enero del 2021.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 116",
+      "note": "Artículo 116. Reformado por Decreto No.176-2004 de fecha 28 de octubre de 2004, publicado en el Diario Oficial La Gaceta No.30, 586 de fecha 3 de enero de 2005. Ratificado por Decreto No.36-2005 de fecha 29 de marzo del 2005 y publicado en el Diario Oficial La Gaceta No. 30,687 de fecha 4 de mayo del 2005.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 122",
+      "note": "Artículo 122. Párrafo segundo. Interpretado por Decreto No. 41-95 de fecha 14 de marzo de 1995 y publicado en el Diario Oficial La Gaceta No. 27,633 del 21 de abril de 1995.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 145",
+      "note": "Artículo 145. Reformado por Decreto No.270-2011 de fecha 19 de enero de 2012 y publicado en el Diario Oficial La Gaceta No. 32,753 de fecha 21 de febrero de 2012 y Ratificado por Decreto No.232- 2012 de fecha 23 de enero de 2012, publicado en el Diario Oficial La Gaceta No. 33, 033 del 24 de enero de 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 160",
+      "note": "Artículo 160. Interpretado Párrafo 4º. por Decreto No. 160-82 de fecha 25 de noviembre de 1982 y publicado en el Diario Oficial La Gaceta No. 24,035 del 18 de junio de 1983.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 164",
+      "note": "Artículo 164. Interpretando, por Decreto No. 227-2000 de fecha 30 de noviembre del 2000 y publicado en el Diario Oficial La Gaceta No. 29,373 de fecha 9 de enero del 2001.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 171",
+      "note": "Artículo 171. Reformado por Decreto No.273-2011 de fecha 13 de enero de 2012 y publicado en el Diario Oficial La Gaceta No.32,753 de fecha 21 de febrero de 2012 y Ratificado por Decreto No.232-2012 de fecha 23 de enero de 2012, publicado en el Diario Oficial La Gaceta No.33,033 del 24 de enero del 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 182",
+      "note": "Artículo 182. TITULO IV, DE LAS GARANTIAS CONSTITUCIONALES, CAPITULO I DEL HABEAS DATA Y EL AMPARO, Reformado por decreto 237-2012 de fecha 23 de enero del 2012, publicado en el Diario oficial La Gaceta No. 33,033 del 24 de enero del 2013 Ratificado por Decreto 10- 2013 del 30 de enero del 2013, publicado en el Diario Oficial LA Gaceta No. 33,086 de fecha 27 de marzo del 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 183",
+      "note": "Artículo 183. TITULO IV, DE LAS GARANTIAS CONSTITUCIONALES, CAPITULO I DEL HABEAS DATA Y EL AMPARO, Reformado por decreto 237-2012 de fecha 23 de enero del 2012, publicado en el Diario oficial La Gaceta No. 33,033 del 24 de enero del 2013 Ratificado por Decreto 10- 2013 del 30 de enero del 2013, publicado en el Diario Oficial La Gaceta No. 33,086 de fecha 27 de marzo del 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 184",
+      "note": "Artículo 184. TITULO IV, DE LAS GARANTIAS CONSTITUCIONALES, CAPITULO I DEL HABEAS DATA Y EL AMPARO, Reformado por decreto 237-2012 de fecha 23 de enero del 2012, publicado en el Diario oficial La Gaceta No. 33,033 del 24 de enero del 2013 Ratificado por Decreto 10- 2013 del 30 de enero del 2013, publicado en el Diario Oficial LA Gaceta No. 33,086 de fecha 27 de marzo del 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 185",
+      "note": "Artículo 185. TITULO IV, DE LAS GARANTIAS CONSTITUCIONALES, CAPITULO I DEL HABEAS DATA Y EL AMPARO, Reformado por decreto 237-2012 de fecha 23 de enero del 2012, publicado en el Diario oficial La Gaceta No. 33,033 del 24 de enero del 2013 Ratificado por Decreto 10- 2013 del 30 de enero del 2013, publicado en el Diario Oficial LA Gaceta No. 33,086 de fecha 27 de marzo del 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 186",
+      "note": "Artículo 186. TITULO IV, DE LAS GARANTIAS CONSTITUCIONALES, CAPITULO I DEL HABEAS DATA Y EL AMPARO, Reformado por decreto 237-2012 de fecha 23 de enero del 2012, publicado en el Diario oficial La Gaceta No. 33,033 del 24 de enero del 2013 Ratificado por Decreto 10- 2013 del 30 de enero del 2013, publicado en el Diario Oficial LA Gaceta No. 33,086 de fecha 27 de marzo del 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 189",
+      "note": "Artículo 189. Reformado por Decreto No.235-2012 de fecha 23 de enero del 2012, publicado en el Diario Oficial La Gaceta No. 33,033 del 24 de enero del 2013. Ratificado por Decreto No.6-2013 del 30 de enero del 2013, publicado en el Diario Oficial La Gaceta No. 33,062 de fecha 27 de febrero del 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 199",
+      "note": "Artículo 199. numeral 1. Reforma tácita. Conforme a Sentencia de la Corte Suprema de Justicia de fecha 11 de noviembre de 2008 sobre el Recurso de inconstitucionalidad No. 514-592-2008.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 199",
+      "note": "Artículo 199. numeral 8 Reformado por Decreto No.200-2018 del 24 de enero de 2019, y publicado en el Diario Oficial La Gaceta No 34,856 de fecha 28 de enero de 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 199",
+      "note": "Artículo 199. Numeral 9, reformado por Decreto No.298-2002 del 17 de enero del 2002 y publicado en el Diario Oficial La Gaceta No.29, 691 del 25 de enero del 2002. Ratificado por Decreto No. 2-2002 del 25 de enero del 2002 y publicado en el Diario Oficial La Gaceta No.29, 800 del 06 de junio del 2002.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 199",
+      "note": "Artículo 199. numeral 11. Reformado por Decreto No.163 del 25 de noviembre de 1982, y publicado en el Diario Oficial la Gaceta No 24,235 de fecha 07 de febrero de 1984. Ratificado por el Decreto No.10-84 del 9 de febrero de 1984, publicado en el Diario Oficial la Gaceta No. 24,262 del 9 de marzo de 1984.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 200",
+      "note": "Artículo 200. numerales 1, 2, 3, 4 y 5 Derogados por Decreto No 175-2003 de fecha 28 de octubre del 2003 y publicado en el Diario Oficial La Gaceta No. 30,269 del 19 de diciembre del 2003. Ratificado por Decreto No.105-2004 del 27 de Julio del 2004 y publicado en el Diario Oficial la Gaceta No 30,492 de fecha 11 de septiembre del 2004.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 202",
+      "note": "Artículo 202. Reformado por Decreto No.200-2018 de fecha 24 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34, 856 de fecha 28 de enero de 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 205",
+      "note": "Artículo 205 numeral 3. Reformado por Decreto No.235-2012 de fecha 23 de enero de 2002, publicado en el Diario Oficial La Gaceta No.33, 033 del 24 de enero del 2013 Ratificado por Decreto No.6-2013 del 30 de enero del 2013, publicado en el Diario Oficial la Gaceta No. 30,062 de fecha 27 de febrero del 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 205",
+      "note": "Artículo 205 Numeral 7. Reformado por Decreto 200-2018 de fecha 24 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,856 del 28 de enero de 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 205",
+      "note": "Artículo 205 Numeral 9. Reformado por Decreto 262-2000 del 22 de diciembre del 2000, y publicado en el Diario Oficial la Gaceta No. 29,414 del 26 de Febrero del 2000. Ratificado por el decreto 38-2001, del 16 de diciembre del 2001, y publicado en el Diario Oficial la Gaceta N°28,489 del 29 de mayo del 2001.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 205",
+      "note": "Artículo 205 Numeral 10. Reformado por adición, por Decreto No.276-2002 del 08 de agosto del 2002, y publicado en el Diario Oficial la Gaceta No. 29,861 de fecha 16 de agosto del 2002. Ratificado por el Decreto No.241-2003, de fecha 20 de enero del 2004, y publicado en el Diario Oficial la Gaceta No. 30,337 de fecha 10 de marzo del 2004.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 205",
+      "note": "Artículo 205 Numeral 11. Reformado por Decreto No.200-2018 del 24 de enero de 2019 y publicado en el Diario Oficial La Gaceta No. 34,856 de fecha 28 de enero del 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 205",
+      "note": "Artículo 205 Numerales 12 y 13. Reforma tácita. Conforme a sentencia de la Corte Suprema de Justicia de fecha 11 de noviembre de 2008 sobre el Recurso de Inconstitucionalidad No. 514-592-2008, que declara con lugar, la derogación parcialmente de los artículos 239 y 240; y manda su redacción de su texto al original de 1982.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 205",
+      "note": "Artículo 205 Numerales 12 y 13. Reforma tácita. Conforme a sentencia de la Corte Suprema de Justicia de fecha 11 de noviembre de 2008 sobre el Recurso de Inconstitucionalidad No. 514-592-2008, que declara con lugar, la derogación parcialmente de los artículos 239 y 240; y manda su redacción de su texto al original de 1982.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 205",
+      "note": "Artículo 205 Numeral 15. Reformado por Decreto No.231-2012 de fecha 23 de enero de 2012, Publicado en el Diario Oficial La Gaceta No. 33,033 del 24 de enero del 2013. Ratificado por Decreto No.8-2013 del 30 de enero del 2013, Publicado en el Diario Oficial La Gaceta No. 33,062 de fecha 27 de febrero del 2013",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 205",
+      "note": "Artículo 205 Numeral No.19. Reformado por Decreto No.2-2005 de 26 de enero del 2005 Publicado en el Diario Oficial La Gaceta No. 30,643 del 10 de marzo del 2005.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 205",
+      "note": "Artículo 205 Numeral 20. Reformado por Decreto No.200-2018 del 24 de enero del 2019 y publicado en el Diario Oficial La Gaceta No. 34,856 de fecha 28 de enero de 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 205",
+      "note": "Artículo 205 Numeral 24. Reformado por Decreto No.163 del 25 de noviembre de 1982 y publicado en el Diario Oficial La Gaceta No. 24,235 de fecha 7 de febrero de 1984 y ratificado por Decreto No.10-84 del 9 de febrero de 1984 y publicado en el Diario Oficial La Gaceta No. 24,262 del 9 de marzo de 1984.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 205",
+      "note": "Artículo 205 Numeral 38. Reformado por Decreto No.268-2002 del 17 de enero del 2002. y publicado en el Diario Oficial La Gaceta No. 29,691 de fecha 25 de enero del 2002. Ratificado por Decreto Nº 2- 2002 del 25 de enero del 2002 y publicado en el Diario Oficial La Gaceta No. 29,800 de fecha 6 de junio del 2002.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 208",
+      "note": "Artículo 208 Numeral 2. Interpretado mediante Decreto No.169-86 del 30 de octubre del 1986, publicado en el Diario Oficial La Gaceta No.25, 097 de fecha 10 de diciembre de1986.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 208",
+      "note": "Artículo 208 Numeral 13. Reforma por Decreto No.166-2008 publicado en el Diario Oficial La Gaceta No.31,765 del 19 de noviembre de 2008.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 213",
+      "note": "Artículo 213. Reformado por Decreto No.200-2018 de fecha 24 de enero de 2019 y Publicado en el Diario Oficial La Gaceta No. 34,856 de fecha 28 de enero del 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 217",
+      "note": "Artículo 217. Interpretación por Decreto No.169-86 del 30 de octubre del 1986, y publicado en el Diario Oficial La Gaceta No.25, 097 de fecha 10 de diciembre de 1986.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 218",
+      "note": "Artículo 218. Reformado por Decreto No.307-98 del 4 de febrero de 1998 y Publicado en el Diario Oficial La Gaceta No. 28,782 de fecha 2 de marzo de 1999. Ratificado por Decreto No. 161-99 del 20 de octubre de 1999 y Publicado en el Diario Oficial La Gaceta No. 29,034 de fecha 30 de noviembre de 1999.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 222",
+      "note": "Artículo 222. Reformado por Decreto No.268-2002 del 17 de enero de 2002 publicado en el Diario Oficial la Gaceta Nº29,691 de fecha 25 de enero 2002, ratificado por Decreto 2-2002 del 25 de enero 2002, publicado en la Gaceta No. 29,800 del 6 de junio del 2002.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 223",
+      "note": "Artículo 223. Reformado por Decreto No.268-2002 del 17 de enero del 2002 y publicado en el Diario Oficial la Gaceta Nº29,691 de fecha 25 de enero del 2002. Ratificado por Decreto No.2-2002 del 25 de enero 2002, y publicado en la Gaceta No. 29,800 de fecha 6 de junio del 2002.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 224",
+      "note": "Artículo 224. Reformado por Decreto No.268-2002 del 17 de enero del 2002 y publicado en el Diario Oficial la Gaceta Nº29,691 de fecha 25 de enero del 2002. Ratificado por Decreto No.2-2002 del 25 de enero 2002, y publicado en la Gaceta No. 29,800 de fecha 6 de junio del 2002.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 225",
+      "note": "Artículo 225. Reformado por Decreto No.150-2007 del 20 de noviembre de 2007 y publicado en el Diario Oficial La Gaceta No. 32,093 de fecha 19 de diciembre de 2009 vigente 20 días de su publicación, (10 de enero de 2010). Ratificado por Decreto No. 185-2008 de fecha 24 de enero del 2009. Publicado en el Diario Oficial La Gaceta No. 32,034 de fecha 21 de diciembre del 2009 Vigente a partir del 22 de diciembre de 2009.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 226",
+      "note": "Artículo 226 Reformado por Decreto No.268-2002 del 17 de enero del 2002 y publicado en el Diario Oficial la Gaceta Nº29,691 de fecha 25 de enero 2002. Ratificado por Decreto No.2-2002 del 25 de enero del 2002, publicado en la Gaceta No. 29,800 de fecha 6 de junio del 2002.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 227",
+      "note": "Artículo 227 Reformado por Decreto No.268-2002 del 17 de enero del 2002 y publicado en el Diario Oficial la Gaceta Nº29,691 de fecha 25 de enero 2002. Ratificado por Decreto No.2-2002 del 25 de enero del 2002, publicado en la Gaceta No. 29,800 de fecha 6 de junio del 2002.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 229",
+      "note": "Artículo 229. interpretado por Decreto No.169-86 del 30 de octubre del 1986, publicado en el Diario Oficial la Gaceta No.25, 097 del 10 de diciembre de 1986.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 230",
+      "note": "Artículo 230. Reformado por Decreto No.268-2002 del 17 de enero de 2002 publicado en el Diario Oficial la Gaceta No. 29,691 de fecha 25 de enero 2002, ratificado por Decreto No.2-2002 del 25 de enero 2002, publicado en la Gaceta No. 29,800 del 6 de junio del 2002.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 232",
+      "note": "Artículo 232. Reformado por Decreto No.150-2007 del 20 de noviembre de 2007 y Publicado en le Diario Oficial La Gaceta No. 32,093 de fecha 19 de diciembre de 2009, vigente 20 días de su publicación, (10 de enero de 2010). Ratificado por Decreto No. 185-2008 de fecha 24 de enero de 2009 y Publicado en el Diario Oficial La Gaceta No. 32,094 de fecha 21 de diciembre de 2009. Vigente a partir del 22 de diciembre de 2009.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 233",
+      "note": "Artículo 233 Reformado por Decreto No.231-2012 de fecha 23 de enero del 2012, publicado en el Diario Oficial La Gaceta No. 33,033 del 24 de enero del 2013. Ratificado por Decreto No.8-2013 del 30 de enero del 2013, Publicado en el Diario Oficial La Gaceta No. 33,062 de fecha 27 de febrero de 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 234",
+      "note": "Artículo 234. Reformado por Decreto No.231-2012 de fecha 23 de enero del 2012, publicado en el Diario Oficial La Gaceta No. 33,033 del 24 de enero del 2013. Ratificado por Decreto No.8-2013 del 30 de enero del 2013, Publicado en el Diario Oficial La Gaceta No. 33,062 de fecha 27 de febrero de 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 235",
+      "note": "Artículo 235. Reformado conforme a Sentencia de la Corte Suprema de Justicia de fecha 11 de noviembre de 2008 sobre el Recurso de Inconstitucional No. 514- 592-2008.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 236",
+      "note": "Artículo 236. Reformado conforme a Sentencia de la Corte Suprema de Justicia de fecha 11 de noviembre de 2008 sobre el Recurso de Inconstitucional No. 514- 592-2008.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 238",
+      "note": "Artículo 238. Reformado conforme a Sentencia de la Corte Suprema de Justicia de fecha 11 de noviembre de 2008 sobre el Recurso de Inconstitucional No. 514- 592-2008.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 239",
+      "note": "Artículo 239. Reformado conforme a Sentencia de la Corte Suprema de Justicia de fecha 11 de noviembre de 2008 sobre el Recurso de Inconstitucional No. 514- 592-2008.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 240",
+      "note": "Artículo 240 numeral 1). Reformado por Decreto No.200-2018 de fecha 24 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,856 del 28 de enero de 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 240",
+      "note": "Articulo 240 numeral 5). Derogado por Decreto No.268-2002 del 17 de enero del 2002 y publicado en el Diario Oficial La Gaceta de No. 29,691 de fecha 25 de enero del 2002 y Ratificado por Decreto No. 2-2002 del 25 de enero del 2002 y publicado en el Diario Oficial La Gaceta No. 29, 800 de fecha 6 de junio de 2002.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 240",
+      "note": "Artículo 240 numeral 6) Reformado por el Decreto No.166-2008 publicado en el Diario Oficial La Gaceta No.31,765 del 1de noviembre de 2008.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 242",
+      "note": "Artículo 242 párrafo 5. Reformado por Decreto No.200-2018 del 24 de enero del 2019 y publicado en el Diario Oficial La Gaceta No. 34,856 de fecha 28 de enero del 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 243",
+      "note": "Artículo 243. Reformado por el Decreto No.166-2008 publicado en el Diario Oficial La Gaceta No.31,765 del 19 de noviembre de 2008.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 244",
+      "note": "Artículo 244. Reformado por el Decreto No.166-2008 publicado en el Diario Oficial La Gaceta No.31,765 del 19 de noviembre de 2008.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 245",
+      "note": "Articulo 245 numeral 10. Reformado por Decreto No.412-2002 del 13 de noviembre de 2002, y publicado en el Diario Oficial la Gaceta No 30,017 de fecha 20 de febrero de 2003. Ratificado por el Decreto No.1542003 de fecha 23 de septiembre del 2003, publicado en el Diario Oficial la Gaceta No. 30,253 de fecha 01 de diciembre del 2003.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 245",
+      "note": "Artículo 245 numeral 37. Reformado por Decreto No.163 del 25 de noviembre de 1982, y publicado en el Diario Oficial la Gaceta No. 24,235 de 7 de febrero de 1984. Ratificado por Decreto No.10-84 del 9 de febrero de 1984. publicado en la Gaceta No. 24,262 de fecha 09 de marzo de 1984.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 249",
+      "note": "Artículo 249. Reformado por Decreto No.273-2010 de fecha 13 de enero de 2011 y publicado en el Diario Oficial La Gaceta No. 32,443 de fecha 15 de febrero de 2011. Ratificado por Decreto No. 6-2011 del 17 de febrero del 2011 y Publicado en el Diario Oficial La Gaceta No. 32,460 de fecha 7 de marzo de 2011.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 250",
+      "note": "Artículo 250. Numeral 1 Reformado por Decreto No.248-98 del 15 de diciembre de 1989 y publicado en el Diario Oficial la Gaceta No. 26, 038 de fecha 18 de enero de 1990. Ratificado por Decreto No. 4-90 del 27 de enero de 1990 y publicado en el Diario Oficial la Gaceta No. 26,069 de fecha 23 de febrero de 1990.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 263",
+      "note": "Artículo 263. Reforma tácita. Conforme a Sentencia de la Corte Suprema de Justicia de fecha 11 de noviembre de 2008 sobre el Recurso de Inconstitucionalidad No. 514-592-2008.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 267",
+      "note": "Artículo 267. Reformado por Decreto. No.58-86 del 22 de abril de 1986 y publicado en el Diario Oficial la Gaceta Nº24,946 de fecha 13 de junio de 1986 Y ratificado por Decreto No.57-87 del 30 de abril de 1987, publicado en el Diario Oficial la Gaceta No. 25,241 de fecha 04 de junio de 1987.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 272",
+      "note": "Artículo 272. Reformado por Decreto No.200-2018 del 24 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,856 del 28 de enero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 273",
+      "note": "Artículo 273. Reformado por Decreto No.136-95 del 19 de septiembre de 1995 y publicado en el Diario Oficial la Gaceta No. 27,834 de fecha 19 de diciembre de 1995 y Ratificado por Decreto No. 229- 96 del 17 de diciembre de 1996 y publicado en el Diario Oficial la Gaceta No. 28, 172 de fecha de enero de 1997.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 274",
+      "note": "Artículo 274. Reformado por Decretos No.245-98 del 19 de septiembre de 1998 y publicado en el Diario Oficial La Gaceta No.28, 778 de fecha 29 de enero de 1999. Ratificado por Decreto No.2-99 del 25 de enero de 1999. Publicado en el Diario Oficial La Gaceta No. 28,775 de fecha 26 de enero de, 1999.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 274",
+      "note": "Artículo 274. Párrafo tercero. Reformado por Decreto No.200-2018 de fecha 24 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,856 de fecha 28 de enero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 274",
+      "note": "Artículo 274. Interpretado por Decreto No. 223-2011 de fecha 19 de noviembre de 2011 y publicado en el diario Oficial La Gaceta No. 32,685 del 3 de diciembre del 2011. Articulo1 Interpretar los párrafos segundo y último del articulo No. 274 de la Constitución de la República.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 274",
+      "note": "Artículo 274. Reformado por adición por Decreto No.283-2013 del 8 de enero de 2014 y publicado en el Diario Oficial La Gaceta No.33, 346 de fecha 4 de febrero de 2014.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 276",
+      "note": "Artículo 276. Reformado por Decreto No. 24-94 del 10 de mayo de 1994 y publicado en el Diario Oficial la Gaceta No. 27,360 del 30 de mayo de 1994. ratificado por Decreto No.65-95 del 28 de abril de 1995 y publicado en el Diario Oficial la Gaceta No. 27, 672 de fecha 26 de mayo de 1995.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 277",
+      "note": "Artículo 277. Reformado por Decreto No.245-98 del 19 de septiembre de 1998 y publicado en el Diario Oficial la Gaceta. No. 28,778 de fecha 29 de enero de 1999. Y Ratificado por Decreto No.2-99 del 25 de enero del 1999 y publicado en el Diario Oficial la Gaceta No. 28,775 de fecha 26 de enero del 1999.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 278",
+      "note": "Artículo 278. Reformado por Decreto No.245-98 del 19 de septiembre de 1998 y publicado en el Diario Oficial la Gaceta. No. 28,778 de fecha 29 de enero de 1999. Y Ratificado por Decreto No.2-99 del 25 de enero del 1999 y publicado en el Diario Oficial la Gaceta No. 28,775 de fecha 26 de enero del 1999.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 279",
+      "note": "Artículo 279. Reformado por Decreto No.234-2012 de fecha 19 de fecha 23 de enero del 2012, publicado en el Diario oficial La Gaceta No. 33,033 del 24 de enero del 2013. Ratificado por Decreto No.7-2013 del 30 de enero del 2013, publicado en el Diario Oficial La Gaceta No. 33,062 de fecha 27 de febrero del 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 280",
+      "note": "Artículo 280. Reformado por Decreto No.245-98 del 19 de septiembre de 1998 y publicado en el Diario Oficial la Gaceta. No. 28,778 de fecha 29 de enero de 1999. Y Ratificado por Decreto No.2-99 del 25 de enero del 1999 y publicado en el Diario Oficial la Gaceta No. 28,775 de fecha 26 de enero del 1999.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 281",
+      "note": "Artículo 281. Reformado por Decreto No.245-98 del 19 de septiembre de 1998 y publicado en el Diario Oficial la Gaceta. No. 28,778 de fecha 29 de enero de 1999. Ratificado por Decreto No.2-99 de fecha 25 de enero del 1999. publicado en el Diario Oficial la Gaceta No. 28,775 de fecha 26 de enero del 1999.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 282",
+      "note": "Artículo 282. Reformado por Decreto No.245-98 del 19 de septiembre de 1998 y publicado en el Diario Oficial la Gaceta. No. 28,778 de fecha 29 de enero de 1999. Ratificado por Decreto No.2-99 de fecha 25 de enero del 1999. publicado en el Diario Oficial la Gaceta No. 28,775 de fecha 26 de enero del 1999.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 283",
+      "note": "Artículo 283. Reformado por Decreto No.245-98 del 19 de septiembre de 1998 y publicado en el Diario Oficial la Gaceta. No. 28,778 de fecha 29 de enero de 1999. Ratificado por Decreto No.2-99 de fecha 25 de enero del 1999. publicado en el Diario Oficial la Gaceta No. 28,775 de fecha 26 de enero del 1999.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 284",
+      "note": "Artículo 284. Reformado por Decreto No.245-98 del 19 de septiembre de 1998 y publicado en el Diario Oficial la Gaceta. No. 28,778 de fecha 29 de enero de 1999. Ratificado por Decreto No.2-99 de fecha 25 de enero del 1999. publicado en el Diario Oficial la Gaceta No. 28,775 de fecha 26 de enero del 1999.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 285",
+      "note": "Artículo 285. Reformado por Decreto No.245-98 del 19 de septiembre de 1998 y publicado en el Diario Oficial la Gaceta. No. 28,778 de fecha 29 de enero de 1999. Ratificado por Decreto No.2-99 de fecha 25 de enero del 1999. publicado en el Diario Oficial la Gaceta No. 28,775 de fecha 26 de enero del 1999.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 286",
+      "note": "Artículo 286. Reformado por Decreto No.245-98 del 19 de septiembre de 1998 y publicado en el Diario Oficial la Gaceta. No. 28,778 de fecha 29 de enero de 1999. Ratificado por Decreto No.2-99 de fecha 25 de enero del 1999. publicado en el Diario Oficial la Gaceta No. 28,775 de fecha 26 de enero del 1999.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 288",
+      "note": "Artículo 288. Reformado por Decreto No.245-98 del 19 de septiembre de 1998 y publicado en el Diario Oficial la Gaceta. No. 28,778 de fecha 29 de enero de 1999. Ratificado por Decreto No.2-99 de fecha 25 de enero del 1999. publicado en el Diario Oficial la Gaceta No. 28,775 de fecha 26 de enero del 1999.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 290",
+      "note": "Artículo 290. Reformado por Decreto No. 245-98 del 19 de septiembre de 1998 y publicado en el Diario Oficial la Gaceta. No. 28,778 de fecha 29 de enero de 1999. Ratificado por Decreto No.2-99 de fecha 25 de enero del 1999. publicado en el Diario Oficial la Gaceta No. 28,775 de fecha 26 de enero del 1999.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 291",
+      "note": "Artículo 291. Reformado por Decreto No.245-98 del 19 de septiembre de 1998 y publicado en el Diario Oficial la Gaceta. No. 28,778 de fecha 29 de enero de 1999. Ratificado por Decreto No.2-99 de fecha 25 de enero del 1999. publicado en el Diario Oficial la Gaceta No. 28,775 de fecha 26 de enero de 1999.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 293",
+      "note": "Artículo 293. Reformado por Decreto No.136-95 del 19 de septiembre de 1995 y publicado en el Diario Oficial la Gaceta No. 27,834 de fecha 19 de diciembre de 1995 y Ratificado por Decreto No. 229- 96 del 17 de diciembre de 1996 y publicado en el Diario Oficial la Gaceta No. 28, 172 de fecha de enero de 1997.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 294",
+      "note": "Artículo 294. Reformado por Decreto No.236-2012 de fecha 23 de enero del 2012, publicado en el Diario Oficial La Gaceta No. 33,033 del 24 de enero del 2013. Ratificado por Decreto No.9-2013 del 30 de enero del 2013, público en el Diario Oficial La Gaceta No. 33,080 de fecha 20 de marzo del 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Capitulo XII",
+      "note": "Capitulo XII. Reformado por Decreto No. 262-2000 del 22 de diciembre del 2000 y publicado en el Diario Oficial la Gaceta No. 29,414 de Fecha 26 De febrero del 2001. Ratificado por Decreto No. 38-2001 del 16 de diciembre del 2001 y publicado en el Diario Oficial la Gaceta Nº29,489 de fecha 29 de mayo del 2001.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 303",
+      "note": "Artículo 303. Reformado por Decreto No.200-2018 de fecha 24 de enero del 2019, publicado en el Diario Oficial La Gaceta No. 34,856 del 28 de enero del 2019. Ratificado por Decreto No.2-2019 de fecha 29 de enero de 2019 y publicado en el Diario Oficial La Gaceta No.34,864 de fecha 6 de febrero de 2019.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 309",
+      "note": "Artículo 309. numeral 3. Reformado por Decreto No.237-2012 de fecha 23 de enero del 2012, publicado en el Diario Oficial La Gaceta No. 33,033 del 24 de enero del 2013. Ratificado por Decreto No.10-2013 del 30 de enero del 2013, publicado en el Diario Oficial La Gaceta No. 33,086 de fecha 27 de marzo del 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 309",
+      "note": "Artículo 309 numeral 5. Interpretado por Decreto No.10-90 de fecha 22 de febrero de 1990 y Publicado en el Diario Oficial la Gaceta No. 26,115 de fecha 21 de abril de 1990.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 313",
+      "note": "Artículo 313. Reformado por Decreto No. 282-2010 de fecha 19 de enero de 2011 y publicado en el Diario Oficial la Gaceta No. 32,443 de fecha 15 de febrero del 2011. Ratificado por Decreto No.5-2011 de fecha 17 de febrero de 2011 y publicado en el Diario Oficial La Gaceta No. 32,460 de fecha 7 de marzo del 2011",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 313",
+      "note": "Articulo 313 numeral 5. Reformado por Decreto No. 237-2012 de fecha 23 de enero del 2012, publicado en el Diario Oficial La Gaceta No. 33,033 del 24 de enero del 2013. Ratificado por Decreto No.10- 2013 del 30 de enero del 2013, publicado en el Diario Oficial La Gaceta No. 33,086 de fecha 27 de marzo del 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 313",
+      "note": "Articulo 313 Numeral 6. Interpretado por Decreto No. 275-2002 del 8 de agosto del 2002 y publicado en el Diario Oficial la Gaceta No. 29,861 de fecha 16 de agosto del 2002.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 316",
+      "note": "Artículo 316. Reformado por Decreto No.237-2012 de fecha 23 de enero del 2012, publicado en el Diario Oficial La Gaceta No. 33,033 del 24 de enero del 2013. Ratificado por Decreto No.10-2013 del 30 de enero del 2013, publicado en el Diario Oficial La Gaceta No.33, 086 de fecha 27 de marzo del 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 317",
+      "note": "Artículo 317. Reformado por Decreto No.282-2010 de fecha 19 de enero de 2011 y publicado en el diario Oficial La Gaceta No. 32,443 de fecha 15 de febrero de 2011. Ratificado por Decreto No.5-2011 de fecha 17 de febrero de 2011 y publicado en el Diario oficial La Gaceta No. 32,460 de fecha 7 de marzo del 2011.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 329",
+      "note": "Artículo 329. Reformado por Decreto No. 236-2012 de fecha 23 de enero del 2012, publicado en el Diario Oficial La Gaceta No. 33,033 del 24 de enero del 2013. Ratificado por Decreto No.9-2013 del 30 de enero del 2013, publicado en el Diario Oficial La Gaceta No. 33,080 de fecha 20 de marzo del 2013.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 329",
+      "note": "Artículo 329. Reformado por adición por Decreto No.283-2013 del 8 de enero de 2014 y publicado en el Diario Oficial La Gaceta No.33, 346 de fecha 4 de febrero de 2014.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 365",
+      "note": "Artículo 365. Interpretado por Decreto No.169-86 del 30 de octubre de 1986. Publicado en el Diario Oficial La Gaceta No. 25,097 del 10 de diciembre de 1986.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 370",
+      "note": "Artículo 370. Derogado por Decreto No.268-2002 del 17 de enero del 2002 y publicado en el Diario Oficial La Gaceta No. 29,691 de fecha 25 de enero del 2002.Ratificado por Decreto No.2-2002 del 25 de enero del 2002 y publicado en el Diario Oficial La Gaceta Nº29,800 de fecha 6 de junio del 2002.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 373",
+      "note": "Artículo 373. Interpretado por Decreto No. 169-86 del 30 de octubre de 1986, publicado en el Diario Oficial la Gaceta No. 25,097 del 10 de diciembre de 1986.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 373",
+      "note": "Artículo 373. Interpretado por Decreto No. 169-86 del 30 de octubre de 1986, publicado en el Diario Oficial la Gaceta No. 25,097 del 10 de diciembre de 1986.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    },
+    {
+      "provision": "Artículo 377",
+      "note": "Artículo 377. Derogado por Decreto No. 262-2000 del 22 de diciembre del 2000 y publicado en el Diario Oficial La Gaceta Nº29,414 de fecha 26 de febrero del 2001. Ratificado por Decreto No. 38- 2001 del 16 de abril del 2001.publicado en el Diario Oficial Gaceta Nº29,489 de fecha 29 de mayo del 2001.",
+      "source": "https://www.oas.org/ext/Portals/33/adam/Content/RsU8CsGIXU29uci6sllzCw/Text/ConstituciondelaRepublica(actualizadanoviembre2021).pdf"
+    }
+  ]
+}
