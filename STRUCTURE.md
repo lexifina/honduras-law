@@ -23,8 +23,11 @@ Each version is one commit dated 12:00 America/Tegucigalpa on the day it took ef
 trailer; `In-force-basis:` says where that day comes from:
 
 - a decree or acuerdo from a La Gaceta extract: its own commencement clause read against the issue's masthead day
-  (the day of publication, the day after, or N days after). A clause tied to approval or signature, business days,
-  or no clause at all: the instrument is held, not dated;
+  (the day of publication, the day after, or N days after). A decreto of the Congreso Nacional with a complete text that
+  says nothing about commencement takes the constitutional default, Constitución art. 221 (`constitucion/art-221.md`:
+  twenty days after its publication in La Gaceta; `In-force-basis:` reads `Constitución art. 221 default (no own
+  clause; 20 days after La Gaceta publication <day>)`). A clause tied to approval or signature, business days, or no
+  clause at all in any other instrument: the instrument is held, not dated;
 - consolidated editions (CEDIJ, OAS): as each commit says (the edition's own date);
 - the Código de Comercio: its promulgation, 1 May 1950, from WIPO Lex (`Source-status: secondary copy`).
 
