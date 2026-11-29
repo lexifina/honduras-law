@@ -1,6 +1,6 @@
 # Decreto 1-2018
 
-La Gaceta No. 34767, 2018-10-13 (Gaceta Digital de la Empresa Nacional de Artes Gráficas: <https://www.enag.gob.hn/index.php/gaceta-digital/20181013-34767/download>). En vigor: 2018-10-13 (the day of publication).
+La Gaceta No. 34767, 2018-10-13 (Gaceta Digital de la Empresa Nacional de Artes Gráficas: <https://www.enag.gob.hn/index.php/gaceta-digital/20181013-34767/download>). En vigor: 2018-10-14 (the day after publication).
 
 | Disposición | Archivo |
 | --- | --- |
