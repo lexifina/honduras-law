@@ -86,7 +86,7 @@ The Código Penal is credited to Decreto 130-2017. Every other version is the "o
 
 See [`LICENSE`](LICENSE). The sources state no licence; the texts are reproduced as official legal texts, with attribution to the bodies that published them, and the Organization of American States does not endorse this repository. Lexifina's arrangement, tables, commit messages and tools are dedicated to the public domain under CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by Claude Code running Claude Opus 5.5, and for the codes of ethics and the decrees a language model chose the official text regions and page boundaries in the PDFs (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by an AI model, and for the codes of ethics and the decrees a language model chose the official text regions and page boundaries in the PDFs (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
